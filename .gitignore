@@ -1,0 +1,7 @@
+# Arquivos gerados na compilacao em C
+*.exe
+*.o
+*.obj
+
+# Arquivos de depuracao
+*.pdb
